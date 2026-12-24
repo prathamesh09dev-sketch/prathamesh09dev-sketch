@@ -9,13 +9,3 @@
   <img src="https://streak-stats.demolab.com/?user=prathamesh09dev-sketch&theme=nightowl&hide_border=true&cache_seconds=86400" alt="prathamesh09dev-sketch's GitHub Streak" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=prathamesh09dev-sketch&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=prathamesh09dev-sketch&theme=github-dark&mode=dark" alt="prathamesh09dev-sketch's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=prathamesh09dev-sketch&theme=github-dark&mode=dark" alt="prathamesh09dev-sketch's Activity Graph" />
-</p>
-
