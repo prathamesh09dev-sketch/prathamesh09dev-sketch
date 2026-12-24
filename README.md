@@ -50,8 +50,3 @@
   <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=prathamesh09dev-sketch&theme=github-dark&mode=dark" />
 </picture>
 
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>prathamesh09dev-sketch · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prathamesh09dev-sketch">GitSkins</a></sub></p>
